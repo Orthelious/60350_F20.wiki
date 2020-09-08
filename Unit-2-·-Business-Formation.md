@@ -1,4 +1,5 @@
 [![](http://img.youtube.com/vi/wGjbpl2F7V8/0.jpg)](http://www.youtube.com/watch?v=wGjbpl2F7V8 "")
+[Unit 2 · Business Formation](https://www.youtube.com/watch?v=wGjbpl2F7V8&t=2355s&ab_channel=ThomasHughes)
 
 ###### Unit Two
 
