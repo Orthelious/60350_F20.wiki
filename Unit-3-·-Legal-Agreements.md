@@ -2,6 +2,9 @@
 
 Get it in writing! This unit is all about how we make agreements concrete and legally enforceable. We'll start with the standards of legal agreements and then delve into contracts, best practices, negotiation, enforcement, and litigation.
 
+[![](http://img.youtube.com/vi/REGLuFzqCFE/0.jpg)](http://www.youtube.com/watch?v=REGLuFzqCFE "")
+
+
 | Sections                                      |
 | --------------------------------------------- |
 | [Standards for Legal Agreements](#standards)  |
