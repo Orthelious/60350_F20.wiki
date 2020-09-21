@@ -11,7 +11,6 @@ Get it in writing! This unit is all about how we make agreements concrete and le
 | [Contracts in Creative Practices](#contracts) |
 | The Negotiation Process                       |
 | Enforcement, Breach, and Defense              |
-| Resources                                     |
 
 ![](https://camo.githubusercontent.com/f3b778ca2abc6e999a66b2541db4a627f6ea82d5/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4b39734a524e487951703369772f67697068792e676966)
 
@@ -112,7 +111,7 @@ Most often, this process can be easily achieved through the use of a **Notary Pu
 
 ###### Invalidation
 
-Let's say that you need to prove to a court that a contract was not made in good faith. What are your defenses? There are typically three main cases for a court to declare a contract invalid:
+Let's say that you need to prove to a court that a contract was not made in good faith. What are your defences? There are typically three main cases for a court to declare a contract invalid:
 
 | Three Types of Invalidation                                  |                                                              |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -253,15 +252,260 @@ What I really like about this video is it ties in what we've discussed in the in
 
 ## The Negotiation Process 
 
+<img src="https://camo.githubusercontent.com/77cc71914ff74e571cae145bc669bd809a25fa60/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f336f365a74306669665459346852495564472f67697068792e676966" alt="img" style="zoom:200%;" />
+
+| Parts                           |
+| ------------------------------- |
+| What is Negotiation?            |
+| The Negotiation Matrix          |
+| The five steps of a negotiation |
+| Tools of persuasion             |
+| Common pitfalls                 |
+
+### What is negotiation?
+
+### — A quick definition
+
+*Negotiation is…*
+
+- A process for settling differences
+- A method for achieving compromise and agreement
+- A way to avoid argument and dispute
+
+*Negotiation is not…*
+
+- About winning at all costs
+
+What are some negotiations you have participated in?
+
+### The two factors
+
+Good negotiators are seeking a balance between two factors:
+
+1. Gaining as much value as possible
+2. Preserving the relationship with the other party
+
+
+
+### The Negotiation Matrix
+
+Determining how you will fulfill your wants and needs while considering their wants and needs will define your negotiation style. This is best illustrated by the Lewicki and Hiam Negotiation Matrix.
+
+[![img](https://github.com/Orthelious/PDCP_Spring2019/raw/master/images/g3_matrix.png?raw=true)](https://www.negotiations.com/articles/negotiation-conflict-profiles/)
+
+
+
+###### 2. The five steps of negotiation
+
+| Five Steps of Negotiation      |
+| ------------------------------ |
+| Preparation and Planning       |
+| Setting the Stage              |
+| Clarification                  |
+| Bargaining and Problem Solving |
+| Closure and Implementation     |
+
+##### 1. *Preparation and Planning*
+
+*You have to be prepared before you walk into the negotiation:*
+
+- Gather information and cement your position
+- Know your WATNA, BATNA and ZOPA
+
+*...my what-now?*
+
+- **W.A.T.N.A** — Worst Alternative To a Negotiated Agreement
+  - If you can’t come to an agreement, what’s the worst case scenario?
+- **B.A.T.N.A.** — Best Alternative To a Negotatiated Agreement
+  - If this doesn’t work out, do you have a backup plan?
+- **Z.O.P.A** — Zone Of Potential Agreement
+
+![img](https://github.com/Orthelious/PDCP_Spring2019/raw/master/images/g3_zopa.png?raw=true)
+
+##### 2. *Setting the Stage*
+
+Understand the parameters of the negotiation:
+
+- Who are the parties?
+- Who are the negotiators?
+- Where will this take place?
+- What is the time limit?
+- Is there anything that is off-limits?
+
+##### 3. *Clarification*
+
+Clarify what you’re negotiating:
+
+- What are you negotiating?
+- What’s the goal(s) of the negotiation?
+- What’s the priority?
+- Do you have some common ground?
+
+##### 4. *Bargaining and Problem Solving*
+
+*Offer! Counter-offer! Propose! Deny! Argue! Haggle! Fight it out!*
+
+##### 5. *Closure and Implementation*
+
+Once you’ve come to an agreement:
+
+- Solidify the terms
+- Make a plan of action
+
+
+
+## Tools of Persuation
+
+Negotiators’ tactics and moves to gain advantage often fall under three general tools of persuasion:
+
+| **Perception and appearance**                                |                                                              |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| ![img](https://camo.githubusercontent.com/4b4c30fa84fac0954a642baa70750c917cd6e2dc/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f33394436504734564f4331536f2f67697068792e676966) | · Using positions of authority to claim a higher ground. <br />· Relying on the other parties' perception to gain a higher ground (Age, gender, size, appearance). |
+| **Emotion and attitude**                                     |                                                              |
+| ![img](https://camo.githubusercontent.com/9a2da962dd49234962504b27bf67fb8f29d3591d/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6b396b72557447324e61614b512f67697068792e676966) | · Ramping up the other parties emotions using tactics like anger, guilt, condescension, pity and in many cases low-key gaslighting. |
+| **Logic and reason**                                         |                                                              |
+| ![img](https://camo.githubusercontent.com/53c72f0eea1ddd58b1ff75f34f98468b771a9bd7/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f614937526574324c34686e4d492f67697068792e676966) | Creating a sound argument based on a strong, logical framework. |
+
+In short, if the other party resorts to tactics 1 & 2, it's because they don't have a strong 3.
+
+------
+
+
+
 
 
 ###### Section 4
 
-## Enforcement, Breach, and Defense
+## Enforcement, Breach, and Defence
+
+| Parts                             |
+| --------------------------------- |
+| How a Contract Can End            |
+| Enforcing a Contract              |
+| Consequences of a Contract Breach |
+| Defences                          |
+
+### How a Contract Can End
+
+Depsite our best efforts, business releationships don't always work out. Knowing how to end a contract is just as important as knowing how to create one. This chapter, more than any prior chapter, I have to emphasize that speaking with a legal professional is the best practice.
+
+There are three primary cases for how a contract can end:
+
+#### 1. The Best Case
+
+If things goes *well* and/or the contract is for a *set period of time:*
+
+- The contract should end automatically once the duties of both parties have been fulfilled.
+
+#### 2. The "meh" Case
+
+If things *aren’t going well* and/or the contract is *ongoing*:
+
+- **By agreement** – Both parties agree to end the contract early. This should absolutely be done in writing!
+- **By frustration** – Something happens that prevents the contracts from being completed and is out of both parties’ control. For example, an extreme weather event.
+- **For convenience** – A party can quit at any time by notifying the other party. This is not an automatic option, it has to be built into the contract's clauses.
+
+#### 3. The Worst Case
+
+- **Due to breach** – If one party is not following the terms of the contract, the other party may sue for damages and/or to terminate the contract.
 
 
 
-###### Section 5
+### Enforcing a Contract
 
-## Resources
+Contracts can be tricky when it comes to enforcement. Remember that a contract is a set of promises that is easily understood by a third party. In the case of enforcing a contract, that third party is often a court of law.
+
+#### // Understanding your jurisdiction
+
+Where you are based (or we're the contracted business is taking place) has a major effect on how a contract is enforced. You have to adhere to state and local laws when enforcing your contract. This is why the "governing law" clauses are so important.
+
+A few factors to be aware of:
+
+- State laws
+- Statute of limitations — the set time period in which you are able bring legal action.
+- [Statutes of fraud](https://en.wikipedia.org/wiki/Statute_of_frauds) — these are statutes that determine if a contract *must* be in writing or what level of evidence you need to prove the contract. Examples include things like marriage licenses, purchase of property, and execution of a will.
+
+
+
+#### // Minor breach or Material breach
+
+When someone breaches (breaks) a contract, it's important to determine to what degree the contract was breached:
+
+- Minor breach
+
+> Also referred to as partial breach, it is a breach of contract that is less severe than a material breach and it gives the harmed party the right to sue for damages but does not usually excuse him from further performance. [[source\]](https://lawshelf.com/courseware/entry/material-v-minor-breach)
+
+- Material breach
+
+> A substantial breach of contract usually excusing the harmed party from further performance and giving him the right to sue for damages. [[source\]](https://lawshelf.com/courseware/entry/material-v-minor-breach)
+
+
+
+#### // Arbitration, mediation, and settlement
+
+Before jumping straight into a lawsuit, there are a couple of steps in-between you can turn to. These are steps that should absolutely be handled by lawyers. Sometimes these steps are built into the contract itself as a required first course of action.
+
+- **Arbitration** — This course of action involves both parties agreeing to a third party arbitor (outside of the courts). The neutral arbitor has the authority to make a decision about how the dispute should be resolved.
+- **Mediation** — This course of action is bringing in a trained third party who will help both sides resolve the dispute. The key difference here is that a mediator *does not* have the authority to decide how the dispute is resolved. They are essentially just a legally trained, neutral helper.
+- **Settlement** — A settlement is the resolution between the disputing parties. Settlements are a contractual agreement on how to proceed. Sometimes settlements involve one party paying damages to the other.
+
+
+
+#### // Legal action
+
+In short, taking someone to court should absolutely, 100% involve trained, licensed legal counsel. To do otherwise is to put yourself at risk.
+
+
+
+### Consequences of a contract breach
+
+<img src="https://media.giphy.com/media/55tAbmC1QDDpp8x774/giphy.gif" alt="img" style="zoom:200%;" />
+
+When one party breaches a contract, under US law the other party is allowed to seek relief. Relief is also commonly referred to as a remedy. But an even better word that we will use is *consequences.*
+
+There are three common types of remedy:
+
+#### // Damages
+
+The most common remedy, damages refers to the type of payment one party receives as compensation for a contract breach.
+
+There are a few primary types:
+
+- **Compensatory damages**
+
+> Compensatory damages are money awarded to a plaintiff to compensate for damages, injury, or another incurred loss. Compensatory damages are awarded in civil court cases where loss has occurred as a result of the negligence or unlawful conduct of another party. To receive compensatory damages, the plaintiff has to prove that a loss occurred and that it was attributable to the defendant. The plaintiff must also be able to quantify the amount of loss in the eyes of the jury or judge. [[Source\]](https://www.investopedia.com/terms/c/compensatory-damages.asp)
+
+- **Punitive damages**
+
+> Punitive damages are legal recompense that a defendant found guilty of committing a wrong or offense is ordered to pay on top of compensatory damages. They are awarded by a court of law when compensatory damages are deemed to be insufficient. [[Source\]](https://www.investopedia.com/terms/p/punitive-damages.asp)
+
+- **Liquidated damages**
+
+> A liquidated damages clause specifies a predetermined amount of money that must be paid as damages for failure to perform under a contract. The amount of the liquidated damages is supposed to be the parties’ best estimate at the time they sign the contract of the damages that would be caused by a breach. While liquidated damages provisions can have advantages, they are not always enforceable. If the predetermined amount of damages ends up grossly disproportionate to the actual harm suffered, courts will refuse to enforce the provision on the grounds that it is a penalty instead of an estimate of actual damages. [[Source\]](https://www.nolo.com/legal-encyclopedia/when-are-liquidated-damage-provisions-enforceable.html)
+
+#### // Specific Performance
+
+In addition (or in place of) damages, a plaintiff can also seek *specific performance.* This is the court ordering the breaching party to perform a specific duty that was in the original contract.
+
+#### // Cancellation and Restitution
+
+Pretty straightforward:
+
+- **Cancellation** — the contract is considered void. Relieves all parties of any obligations.
+- **Restitution** — The non-breaching party is put back in the position it was in prior to the breach.
+
+
+
+### Defenses
+
+When we find ourselves in a breach of contract, we may have to defend ourselves to the other party, to a third party arbiter, or in court. The following list comes from [Free Advice: Law](https://law.freeadvice.com/general_practice/contract_law/defenses_contracts.htm). Here are the common legal defenses for contract breaches:
+
+| Defenses                                                     |                                                              |
+| ------------------------------------------------------------ | ------------------------------------------------------------ |
+| ![img](https://camo.githubusercontent.com/56f59c76ba59b0bae9c04e5bfbe0530ba95f5580/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f694d4f6b3377666d4535496f452f67697068792e676966) | **Mutual or Unilateral Mistake**<br /><br />There are two types of mistakes that can be claimed in a defense:<br /><br />1. **Mutual Mistake** — Both parties made a major mistake that makes the contract unenforceable. <br /><br />2. **Unilateral Mistake** — When only one party makes a mistake. Unilateral mistakes usually aren't a basis for voiding a contract. However, if the other party *knew about the mistake*—and did nothing to correct the other party—a court may decide that the contract is not enforceable. |
+| ![img](https://camo.githubusercontent.com/4579fef4f152f4a09a3c3eb1a486cd778255d44d/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f336f37575477634f35634c41564c355a374f2f67697068792e676966) | **Duress or Undue Influence**<br /><br />We covered duress when we covered the three common cases for invalidation. Essentially, a contract can be deemed unenforceable if one party was coerced into signed through extreme measures like physical threats or threats of legal action. <br /><br />Undue influence is similar to duress, but not as intense. This is more about when someone exercises control over you. *For example: Your boss threatens to terminate your position if you do not co-sign on their personal loan application.* |
+| ![img](https://camo.githubusercontent.com/4a61fdfa0636b0eac91e2365f18378d84dd74863/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f704c6e786270566f73676a45342f67697068792e676966) | **Unconscionability**<br /><br />This one is a little funky, but bascially a contract can be considered unconcionable when it is grossly unfair to one party. This is a case that would absolutely need the analysis of a trained legal counsel to make this defense. |
+| ![img](https://camo.githubusercontent.com/a7adaa22a5710f98374fd4fee29866eb7247e60b/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f70376f32554553466a433455302f67697068792e676966) | **Misrepresentation or Fraud**<br /><br />This is when one party grossly misrepresents a material part of a contract and the other party relied on that misrepresentation as part of the contract. For example, one party promises the intellectual property rights to an artwork in a sale, when it is later determined that party did not have the ability to sell those rights. <br /><br />Fraud is when misrepresentation happens *on purpose.* |
+| ![img](https://camo.githubusercontent.com/eb62e5616d494a5114157049ef897d30f982caed/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f336f3835784b50414544437558785265704f2f67697068792e676966) | **Impossibility or Impracticability**<br /><br />I like to think of this as the 'Tornado Clause.' This is when something happens—not through the fault of either party—that makes the contract impossible to complete as written. For example, your recording studio is destroyed by a tornado—making it impossible to hold up your side of a recording contract. |
+| ![img](https://camo.githubusercontent.com/927728a166d5a1ca540dcc5731e98c7131aeacb3/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6c314b566169787138784c786f484574692f67697068792e676966) | **Frustration of Purpose**<br /><br />This is very similar to Impossiblity or Impracticality, but this refers to a party's *reason for entering the contract.* Let's say that instead of a tornado, your star record producer—the main reason the band signed with your recording company—dies suddenly and unexpectedly. Now the band has no real reason to want to work with you, as they specifically wanted to work with that producer as part of the agreement. <br /><br />Just like the tornado, this was not the fault of either party and could not have been reasonably expected when entering into the contract. |
 
