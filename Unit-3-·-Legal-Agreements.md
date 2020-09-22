@@ -4,6 +4,8 @@ Get it in writing! This unit is all about how we make agreements concrete and le
 
 [![](http://img.youtube.com/vi/REGLuFzqCFE/0.jpg)](http://www.youtube.com/watch?v=REGLuFzqCFE "")
 
+[![](http://img.youtube.com/vi/QTshxL2hGaQ/0.jpg)](http://www.youtube.com/watch?v=QTshxL2hGaQ "")
+
 
 | Sections                                      |
 | --------------------------------------------- |
