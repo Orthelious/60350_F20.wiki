@@ -1,6 +1,6 @@
 # Representation and Labor
 
-The main focus of the unit will be on professional relationships—how do we define what our relationships are with the people we work with? Who can represent us and what are the implications for that relationship? How do we hire someone? In this unit, we'll cover the concept of agency and how that builds out into the common practices of defining, hiring, and managing a labor force.
+The main focus of the unit will be on professional relationships—how do we define what our relationships are with the people we work with? Who can represent us and what are the implications for that relationship? How do we hire someone? In this unit we'll cover the concept of agency and how that builds out into the common practices of defining, hiring and managing a labor force.
 
 | Sections                                                     |
 | ------------------------------------------------------------ |
@@ -23,7 +23,7 @@ Let's really emphasize that concept:
 The concept of agency guides us in answering some essential questions in business:
 
 - Does this person/company represent us? To what extent?
-- Are they our employees? Or are they an independent contractor?
+- Are they our employee? Or are they an independent contractor?
 - Do I represent them? To what extent?
 - Am I an employee or an independent contractor?
 - How much power and control does this person/company have over my work? Over me?
@@ -41,7 +41,7 @@ The concept of agency guides us in answering some essential questions in busines
 
 ![](https://media.giphy.com/media/MI7AGG5nc4bII/giphy.gif)
 
-How we interact with someone in our business can be boiled down to one word: relationships. Once we know our relationship with someone, we can understand what powers we grant them. Furthermore, we can understand what our responsibility is to them. 
+How we interact with someone in our business can be boiled down to one word: relationships. Once we know our relationship to someone, we can understand what powers we grant them. Furthermore, we can understand what our responsibility is to them. 
 
 ### Essential Terminology
 
@@ -143,7 +143,7 @@ What kind of business would the following agents in creative practices conduct o
 
 This agent possesses interest (owns or controls) some aspects of the Principal’s business.
 
-This is an agent with some skin in the game. They will benefit personally from acting as an agent for your business. For example: If an agent representing an author's new book is also a contributing writer, their decision-making will be affected more so than if they had no ownership over the product.
+This is an agent with some skin in the game. They will benefit personally from acting as an agent for your business. For example: If an agent representing a author's new book is also a contributing writer, their decision-making will be affected more so than if they had no ownership over the product.
 
 ![img](https://camo.githubusercontent.com/3ff7c8b30f719c11cb6f137624b39a4fb6e68da7/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f3956676a4e755771644337516d4c744c63582f67697068792e676966)
 
@@ -153,13 +153,13 @@ What's a way that an Agent with Interest could be negative?
 
 ###### **// SUBAGENT** 
 
-A secondary agent who is representing both the primary agent and principal.
+An secondary agent who is representing both the primary agent and principal.
 
 ![](https://media.giphy.com/media/AMsZDTy89XZKM/giphy.gif)
 
 Sometimes an agent needs to bring in someone else they trust to get a job done. Think of a general contractor working on your house that may need to bring in a plumber. Or an appraiser that may bring in an expert on West African sculpture to determine how much a collector should spend on a particular piece. Or a film director who needs to employ a cinematographer to work on the movie you're producing. 
 
-These subagents work for both the agent and you (the principal). The key thing to remember here is that there is often a separation of one or two people between you and the subagent—while this person should act on your behalf, messages can get lost or misconstrued. 
+These subagents work for both the agent and you (the principal). The key thing to remember here is that there is often a seperation of one or two people between you and the subagent—while this person should act on your behalf, messages can get lost or miscontrued. 
 
 ## C. The Four Essential Components of Agency Relationships
 
@@ -182,7 +182,7 @@ There are four primary, somewhat wonky, ways to form an agency relationship:
 
 - By **Agreement**: Both parties agree to a relationship by verbal or written agreement.
 
-- By **Ratification**: A third party sets up the relationship, and the agent and the principal agreed. Think of this like matchmaking. 
+- By **Ratification**: A third party sets up the relationship, and the agent and the principal agree. Think of this like matchmaking. 
 
   An example of this is the real estate website Zillow. When requesting to see a property, Zillow will act as the intermediary and set you up with a licensed Real Estate agent in order to view the property. 
 
@@ -201,7 +201,7 @@ There are four primary, somewhat wonky, ways to form an agency relationship:
 ![](https://media.giphy.com/media/P07JtCEMQF9N6/giphy.gif)
 
 *What level of control does the Principal have over the Agent?*
-This component is about to what extent does the Principal exercise control over an agent.
+This component is about to what extent does a Principal exercise control over an agent.
 
 - What is the scope of work or job duties for the agent?
 - How much direction and control does the principal exercise over the agent’s work?
@@ -251,18 +251,12 @@ i.e. How much authority can an agent operate with on the Principal's behalf?
 
 # <a name="labor">Labor and Employment</a>
 
-
-
-*Four sections in this chapter*
-
-A. [The Employer/Employee Relationship](https://github.com/Orthelious/pdcp_2020/wiki/Unit-2:-Labor#empemp)
-B. [Labor Law and the Rights of the Group](https://github.com/Orthelious/pdcp_2020/wiki/Unit-2:-Labor#labor)
-C. [Employment Law and the Rights of the Individual](https://github.com/Orthelious/pdcp_2020/wiki/Unit-2:-Labor#emplaw)
-D. [A Note On Employment Ethics](https://github.com/Orthelious/pdcp_2020/wiki/Unit-2:-Labor#ethics)
-
-Put NPR example here
-
-
+| Parts                                           |
+| ----------------------------------------------- |
+| The Employer/Employee Relationship              |
+| Labor Law and the Rights of the Group           |
+| Employment Law and the Rights of the Individual |
+| A Few Notes On Employment Ethics                |
 
 
 
@@ -278,7 +272,7 @@ The largest set of these laws and regulations apply to how employees are treated
 | ------------------------------------------------------------ |
 | ![](https://media.npr.org/assets/img/2020/08/10/gettyimages-1227939563-990bd0824f2e90f39e972f5a6cd13f6e318fa589-s1200-c85.jpg) |
 | Bobby Allyn, NPR News                                        |
-| Ride-sharing apps Uber and Lyft have long classified their drivers as independent contractors and not employees, skirting requirements to adhere to labor and employment regulations. Now a California Judge has ordered the company to reclassify the drivers as employees, giving them access to the protections of Labor Law. |
+| Ride-sharing apps Uber and Lyft have long classified their drivers as independant contractors and not employess, skirting requirements to adhere to labor and employment regulations. Now a California Judge has ordered the company to reclassify the drivers as employees, giving them access to the protections of Labor Law. |
 
 ### A working definition of "Employee"
 
@@ -326,7 +320,7 @@ This is especially important in creative practices regarding the formation of, a
 - **Labor Union** — an organization of workers formed for the purpose of advancing its members' interests in respect to wages, benefits, and working conditions. [[source\]](https://www.merriam-webster.com/dictionary/labor union)
 - **Collective Bargaining** — negotiation between an employer and a labor union usually on wages, hours, and working conditions. [[source\]](https://www.merriam-webster.com/dictionary/collective bargaining)
 
-### Labor Laws and Regulations to be aware of:
+### Labor Laws and Regulations to be Aware of:
 
 ### // The Fair Labor Standards Act
 
@@ -389,7 +383,7 @@ Want to take a deep dive on employment law and your rights? I've found the websi
 
 ### // Fair Labor Standards Act
 
-- Provides regulation as to the duration of workdays and breaks an employer must provide.
+- Provides regulation as to the duration of workdays, and breaks an employer must provide.
 - Governs applicable salary and overtime requirements set out by the federal government.
   [[Source: FindLaw.com\]](https://smallbusiness.findlaw.com/employment-law-and-human-resources/employment-law-101.html)
 
@@ -448,7 +442,7 @@ In contradiction to the last point, if you find a rule is creating an environmen
 
 ###### // Pay People Equitably.
 
-Pay people what they're worth. If you can't pay them what they're worth—be honest and upfront as to why *before the work begins*. Always have logic and reasoning behind pay rates.
+Pay people what they're worth. If you can't pay them what they're worth—be honest and up front as to why *before the work begins*. Always have logic and reasoning behind pay rates.
 
 And make sure that if they are doing the same work as another employee with the same skill level, **that they receive the same pay.**
 
@@ -465,7 +459,7 @@ Anytime you have an issue with an employer or anytime you need to discuss a huma
 
 ###### // Deal with Problems Immediately and Seek Professional Advice
 
-Think of the last time you brought up an issue with your boss. I'm going to venture a guess that the longer it took for them to address it, the more it felt like they weren't taking you seriously.
+Think of the last time you brought up an issue to your boss. I'm going to venture a guess that the longer it took for them to address it, the more it felt like they weren't taking you seriously.
 
 Deal with problems immediately. If you don't know what to do, seek professional advice from a human resources professional or an employment law attorney.
 
@@ -532,7 +526,7 @@ The IRS gives us at least these three top-level tests to determine whether someo
 - If yes, then you are likely an **employee**
 - If no and the relationship or key aspect of the business has a *set end date* — you are a **contractor**.
 
-### Consequences
+### A3 — Consequences
 
 *There are a number of reasons, but the key ones are:*
 
