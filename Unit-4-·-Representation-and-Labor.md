@@ -8,6 +8,9 @@ The main focus of the unit will be on professional relationships—how do we def
 | [Labor and Employment](#labor)                               |
 | [Independent Contracting and Self-employment](#selfemployment) |
 
+[![](http://img.youtube.com/vi/vPPoMKoi_XY/0.jpg)](http://www.youtube.com/watch?v=vPPoMKoi_XY "")
+
+
 ## <a name="agency">Agency and Representation</a>
 
 ![](https://camo.githubusercontent.com/278198208710f559cdcb4e9d2feda0d003de53af/68747470733a2f2f692e67697068792e636f6d2f6d656469612f506f45444c43384a58555049616448506a512f67697068792e77656270)
