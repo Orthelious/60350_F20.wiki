@@ -10,17 +10,17 @@ This unit is split into three broad categories:
 - Fundrasising - Funds provided on the basis of an agreement that expects performance, but not monetary return.
 - Revenue Generation - Funds earned through the exchange of goods or services or through returns on business investments.
 
-| Sections           |
-| ------------------ |
-| Financing          |
-| Fundrasising       |
-| Revenue Generation |
+| Sections                       |
+| ------------------------------ |
+| [Financing](#financing)        |
+| [Fundrasising](#fundraising)   |
+| [Revenue Generation](#revenue) |
 
 
 
 ###### Section 1 
 
-# Financing
+# <a name="financing">Financing</a>
 
 In short, financing is convincing someone else to give you money and they get an I.O.U.
 
@@ -119,7 +119,7 @@ The difference between publicly traded stock and equity shares is [IMPORTANT…]
 
 ###### Section 2
 
-# Fundraising
+# <a name="fundraising">Fundraising</a>
 
 While financing is technically a form of fundraising, I've broken it awat from this section to drive home a point about gifts and grants: 
 
@@ -318,3 +318,301 @@ Be a good steward of funding!
 2. **Relationships with program officers pays off.** Their job is to give people money, but remember that they are—in best-case scenarios—your collaborator, not your bank account.
 3. **Don't get discourages if you fail! Ask for feedback.** There are many reasons why you did not get funded—it's not automatically because your idea was bad. You'll only find out by following up for feedback.
 4. **Apply!** You'll never know if you don't try.
+
+
+
+###### Section 3
+
+# <a name="revenue">Revenue Generation</a>
+
+In the final of our three sections on income generation, let's quickly review our definitions for each of the broad categories discussed:
+
+- Financing - Funds provided by an individual or corporation, with a monetary return.
+- Fundrasising - Funds provided on the basis of an agreement that expects performance, but not monetary return.
+- Revenue Generation - Funds earned through the exchange of goods or services or through returns on business investments.
+
+In short, I want us to think of revenue generation as "everyday moneymaking." Financing and fundrasising tend to be more appropriate around larger projects, goals and initiatives—i.e. the need for them tends to ebb and flow. I like to think of revenue generation as something that is more on the active, everyday side of making money. 
+
+Revenue generation can also be called *earned income.*  I've chosen to use the broad term revenue generation to help us avoid semantic confusion. 
+
+##### What is earned income?
+
+> **Earned income** is the value delivered to your business that was the direct result of business transaction—the sale of goods and/or services.
+
+- Earned income is money you’ve literally **earned** from a transaction. Two or more parties exchanged something of value.
+- This income is **taxable**
+
+##### According to the IRS, there are two ways to get earned income:
+
+- You work for someone who pays you
+
+- You own or run a business
+
+  [[Source: IRS]](https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income)
+
+| Parts            |
+| ---------------- |
+| Active Income    |
+| Passive Income   |
+| Portfolio Income |
+
+
+
+###### Part 1
+
+## Active Income
+
+*Active income* broadly covers two areas of revenue generation:
+
+- **Sales** —  A good (property in a fixed state) sold by one party to another party for a set **price**.
+- **Services** — Actions performed by one party for another party, for a set **fee**.
+
+*— What are some examples of goods?*
+
+*— What are some examples of services?*
+
+*— Can you think of an example that incorporates both a good and a service?*
+
+##### Let's put this in the context of creative practices. Time to play...
+
+![d4_goodorservice](https://github.com/Orthelious/PDCP_Spring2019/raw/master/images/d4_goodorservice.png)
+
+*Is it a good? A service? Or both?*
+
+- A sculpture
+
+- A film
+
+- An article for a magazine
+
+- Providing vocals at a recording session
+
+- A music license
+
+- A theatrical performance
+
+- A photo shoot for a magazine spread
+
+- Curation of an exhibition
+
+- A film screening
+
+- A design consultation
+
+- An architectural rendering
+
+- Rigging an animated model
+
+  
+
+### Sales and Price
+
+| Two basic types of sales: |                                                              |
+| ------------------------- | ------------------------------------------------------------ |
+| **Direct**                | The seller deals directly with the buyer.                    |
+| **Indirect**              | A sale made via a third party.<br /><br />- Who can think of an example of a third party?<br /><br />- What’s the advantage for the third party? (Spoiler: Commission!)<br /><br />- Always keep in mind who the third party is working for. |
+
+| The basic elements of every sale: |                                                       |
+| --------------------------------- | ----------------------------------------------------- |
+| Two or more parties               | Who is involved in this sale?                         |
+| A consideration                   | What is being sold?                                   |
+| Price                             | What is the set value for the good that is exchanged? |
+| The transfer of goods             | When and how is ownership exchanged?                  |
+| Evidence of sale                  | How do we know the sale took place?                   |
+
+(We're going to cover this process more extensively in a future unit)
+
+| Factors to consider when setting price: |                                                              |
+| --------------------------------------- | ------------------------------------------------------------ |
+| Value Proposition                       | What is the promise of value for your good?                  |
+| Cost-plus pricing                       | What is the price beyond cost-to-produce. What is the markup? |
+| Rarity and demand                       | How many/much of your good is there? <br />Do people want your good? |
+| Competitors' pricing                    | What do your competitors charge? How are your goods similar? How is it different? |
+| Opportunity cost                        | By selling this good, what alternatives do you lose out on?  |
+| Tax burden                              | What taxes will you owe from the sale                        |
+| Type of goods                           | What are you delivering to the buyer? What is the value of that good? Does it come with full IP transfer? Is it just a license? |
+
+*These factors cannot be considered in a vacuum. In order to create a justifiable and defensible price for your work, you have to take into consideration **market value**.*
+
+#### Market Value
+
+I covered this in the very first unit, but as a reminder market value is essentially just the amount for which something can be sold on a given market.
+
+*In what market are the following items valued and sold?*
+
+- Cars
+- Stocks
+- Cattle
+- Music
+- Bananas
+- Banana hammocks
+
+#### Determining Market Value
+
+Price for generic goods is primarily set by a market’s supply and demand. 
+
+In general:
+
+- More demand + less supply = higher prices
+- Less demand + more supply = lower prices
+
+But the goods produced by creative practices can range from generic to quite complex. Trying to determine the market value of art can be elusive, confounding, and is often secretive.
+
+| *Basic factors for determining the market value of a piece of art: (via [Artnet](https://www.artnet.com/auctions/Pages/Common/Help/HowToValueArt.aspx))* |      |
+| ------------------------------------------------------------ | ---- |
+| **Condition** — Is the art in the same condition as when it was made? Has it been altered? Restored? If so, by whom? Has the integrity of the work been maintained? |      |
+| **Provenance** — The sales and acquisition history of an object. How much has it sold for? Who has owned it? |      |
+| **Comparables** — What do similar works (by the same artist) sell for? Within the same medium? Within the same genre? |      |
+| **Subject Matter** — Is the object’s subject matter unique or part of a larger body of work? A genre? A movement? Is it emblematic of an important period or moment of that artist’s career? |      |
+| **Rarity** — The supply. How often and how many works by the artist appear on the market? Is this a singular work, an element of that work, or an edition? |      |
+| **Demand** — Is there a market eager to obtain the work?     |      |
+
+Let's take a deeper dive with this video from Christie's Education:
+
+![](https://github.com/Orthelious/PDCP_Spring2019/raw/master/images/d4_artmarketeconomics.png) https://www.artsy.net/article/artsy-editorial-artworks-prices 
+
+
+
+### Services
+
+##### What is a service?
+
+Let's go back to our definition:
+
+> **Services** — Actions performed by one party for another party, for a set **fee**.
+
+Let's put this in the context of some creative practices:
+
+![](https://github.com/Orthelious/PDCP_Spring2019/raw/master/images/d5_abstract.png)
+
+ https://www.youtube.com/watch?v=DYaq2sWTWAA 
+
+*Who can give a personal example of a time they've performed a service in a creative practice?*
+
+#### Service Contracts
+
+The parameters of a service agreement should be set forth in a service contract.
+
+**— The primary factors to consider in any service contract:**
+
+- **Scope of work** — The service should involve which specific activities? Which activities are not included?
+- **Deliverables** — The specific result of the service. Literally what is delivered to the client upon completion of the service.
+- **Term** — How long do you have to complete the work? What are the deadlines? Are there milestones along the way?
+- **Support** — Who’s responsible for maintaining deliverables? Is the client providing any type of support (i.e. office space, materials, etc.)
+- **Fee/Rate for service** — What do you charge a client?
+
+## Setting Fees and Rates
+
+*Basically...*
+
+![img](https://github.com/Orthelious/PDCP_Spring2019/raw/master/images/d5_goodfastcheap.png)
+
+*but also... *
+
+![img](https://github.com/Orthelious/PDCP_Spring2019/raw/master/images/d5_whatyoulove.png)
+
+![img](https://github.com/Orthelious/PDCP_Spring2019/raw/master/images/d5_artschool.png)
+
+![img](https://github.com/Orthelious/PDCP_Spring2019/raw/master/images/d5_creativepractice.png)
+
+*But for serious...*
+
+#### **Three main types of fees:**
+
+- **Flat** — One lump sum for the whole project.
+- **Rate** — A fee based on units of time worked. i.e. hourly, daily, etc.
+- **Variable** — Changes based on situations or markets. For example: a sliding scale based on company size.
+
+You can mix and match these different fee types according to the project.
+
+#### **Factors to consider when setting a fee/rate:**
+
+- **Value proposition** — What is the promise of value for your service?
+- **Cost-plus pricing**— What is the price beyond cost-to-produce. What is the markup?
+- **Rarity and demand** — What is the market for your services?
+- **Competitors' pricing** — What do your competitors charge? How is your service similar? How is it different?
+- **Opportunity cost** — By taking on one client, what alternatives do you lose out on?
+- **Tax burden** — What taxes will you owe from a job? Did you know that contractors pay higher taxes?!
+- **Type of deliverables** — What are you delivering to the client? What is the value of that deliverable? Is it full IP transfer? Is it just a consultation?
+
+[Workshop: But At What Cost?!](https://github.com/Orthelious/workshops/blob/master/ButAtWhatCost.md)
+
+
+
+###### Part 2
+
+## Passive Income
+
+In brief, I wanted to include this concept but admittedly I don't have a lot to say about it. Essentially passive income is anything that makes you money on a regular basis, with no real participation on your part.
+
+Here is a definition from [Ivestopedia](https://www.investopedia.com/terms/p/passiveincome.asp):
+
+> Passive income is earnings derived from a rental property, [limited partnership](https://www.investopedia.com/terms/l/limitedpartnership.asp), or other enterprise in which a person is not actively involved. As with active income, passive income is usually taxable. However, it is often treated differently by the Internal Revenue Service (IRS). 
+
+Make note of that. In addition to being a good way to boost your income, the IRS wants you to classify this income *seperately* from your active income.
+
+<img src="https://www.zdatatech.com/wp-content/uploads/2020/06/set-it-and-forget-it.gif" style="zoom:200%;" />
+
+I've picked three types of passive income that I think are relevant to creative practices: Rental property, income from a business investment, and royalty payments:
+
+### Rental Property
+
+Do not confuse this with being a Real Estate agent—that's defined as active income because you are materially involved in the activity. 
+
+- If you own a property and are renting it out to someone (make sure there is a lease!), the rent income you make will be considered passive. 
+- One example of this is would be using AirBnB to rent out a room, apartment or house. 
+- The exception to this idea is the concept of 'self-renting.' I.e. you own a space (like your own house) and are renting that space to a business that you run. It's kinda double-dealing...
+
+### Business Investment
+
+This comes into play when you are a limited partner or some type of equity investor. Remember Shark Tank?
+
+![giphy](https://media.giphy.com/media/2Ga8aj2mbUFK8/giphy.gif)
+
+- In this scenario, YOU are the shark
+- Remember, to be considered passive income you cannot materially participate in the business. 
+- Essentially you're just collecting a check for your percentage of earnings. 
+
+### Royalties
+
+This is the one I really like. Taking your intellectual property and setting it up to earn you cash in the background. Think of stock images, beat samples, graphic design templates and typefaces. People pay to have access to these items, but beyond setting up the website or license agreement, earning money requires no real effort on your part. 
+
+*Here are a few examples:*
+
+- Performance royalties for a piece of recorded music
+- Image use licenses for photography or artwork
+- Copyright licenses for downloadable design templates
+- Image Permissions for someone to use your likeness to sell a product or service (Fashion models)
+- Franchise royalties to use a businesses trademark and methods (McDonald's)
+- Limited permissions for a media company to use your video content on their website
+- Publishing royalties for a written work (Through a publisher or self-published on a site like Amazon)
+- Patent royalties on inventions 
+- Software license downloads for publicly available software
+
+For more information, check out this article from [upcounsel](https://www.upcounsel.com/royalty-income)
+
+
+
+###### Part 3
+
+## Portfolio Income
+
+Portfolio income, to my understanding, often gets mixed in with passive income. I've broken it out on its own because the IRS likes to see the distinction between the two. 
+
+Here is a definition from [Ivestopedia](https://www.investopedia.com/terms/p/portfolioincome.asp)
+
+> Portfolio income is money received from investments, dividends, interest, and [capital gains](https://www.investopedia.com/terms/c/capitalgain.asp). Royalties received from investment property* also are considered portfolio income sources.
+
+*Note: investment property is different from rental property (passive income)
+
+The difference between passive income and portfolio income is subtle:
+
+- Passive income, beyond initial setup, generates revenue without any real additional effort. 
+- Portfolio Income usually involves you taking a more active role. For example, the buying and selling of stocks. 
+
+The most common versions of portfolio income are investing in the stock market or collecting interest on investments. 
+
+
+
+
+
