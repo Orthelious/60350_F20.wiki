@@ -1,4 +1,5 @@
-# Unit 9 · Business Planning  
+###### Unit 9 
+# Business Planning  
 
 1. Business Plans and Models
 1. Elements of Business Strategy and Market Analysis, and Long-term Planning
